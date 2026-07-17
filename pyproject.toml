@@ -25,8 +25,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://walletlayer.io"
 Documentation = "https://walletlayer.io/docs"
-Source = "https://github.com/walletlayer/walletlayer-python"
-Issues = "https://github.com/walletlayer/walletlayer-python/issues"
+Source = "https://github.com/walletlayerio-spec/walletlayer-python"
+Issues = "https://github.com/walletlayerio-spec/walletlayer-python/issues"
 
 [build-system]
 requires = ["setuptools>=68", "wheel"]
