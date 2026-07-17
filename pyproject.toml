@@ -1,0 +1,33 @@
+[project]
+name = "walletlayer"
+version = "0.2.0"
+description = "WalletLayer Python SDK for server-side hosted checkout integrations."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["requests>=2.31"]
+keywords = ["walletlayer", "crypto", "checkout", "payments", "webhooks"]
+authors = [
+  { name = "WalletLayer" }
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://walletlayer.io"
+Documentation = "https://walletlayer.io/docs"
+Source = "https://github.com/walletlayer/walletlayer-python"
+Issues = "https://github.com/walletlayer/walletlayer-python/issues"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
